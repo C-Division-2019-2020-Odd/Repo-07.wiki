@@ -13,8 +13,8 @@ Basically, there are many types of clocks. Here are a few of them.
 * HOURGLASS CLOCK
 
 
-![](https://image.shutterstock.com/image-vector/true-transparent-sand-hourglass-isolated-260nw-144798853.jpg)
-* ATOMIC CLOCK
+![81cLq0SpLaL _SX425_](https://user-images.githubusercontent.com/54302910/63639758-04000080-c6b5-11e9-9af2-fe671f9c77f5.jpg)
+ ATOMIC CLOCK
 
 ![](https://assets.fishersci.com/TFS-Assets/CCG/Control-Company/product-images/1087CC.jpg-650.jpg)
 * PENDULUM CLOCK
