@@ -21,8 +21,8 @@ Basically, there are many types of clocks. Here are a few of them.
 
 * PENDULUM CLOCK
 
+![2](https://user-images.githubusercontent.com/54302910/63640412-a45a2300-c6bd-11e9-8680-f70b59d29e61.jpg)
 
-![](https://5.imimg.com/data5/PS/UV/MY-23980158/pendulum-wall-clock-500x500.jpg)
 * QUARTZ CLOCK
 
   
