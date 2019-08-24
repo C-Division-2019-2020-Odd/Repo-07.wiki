@@ -1,5 +1,12 @@
-# **History of a mechanical clock**
-Clock was invented by Christian Huygens
+# **CLOCK**
+
+A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
+
+The term clock was used for a striking clock, while a clock that did not strike the hours audibly was called a **timepiece**. The timekeeping element in every modern clock is a harmonic oscillator, a physical object (resonator) that vibrates or oscillates at a particular frequency This object can be a pendulum, a tuning fork, a quartz crystal, or the vibration of electrons in atoms as they emit microwaves.
+
+Clocks have different ways of displaying the time. Analog clocks indicate time with a traditional clock face, with moving hands. Digital clocks display a numeric representation of time. Two numbering systems are in use; 24-hour time notation and 12-hour notation. Most digital clocks use electronic mechanisms and LCD, LED, or VFD displays. For the blind and use over telephones, speaking clocks state the time audibly in words. There are also clocks for the blind that have displays that can be read by touch. **The study of timekeeping is known as horology**
+
+
 
 
 
@@ -27,3 +34,4 @@ Clock was invented by Christian Huygens
 
 
                                                                                                                                                    
+***
