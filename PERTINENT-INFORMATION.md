@@ -51,6 +51,10 @@ The earliest method of telling the time of day was the sundial. It is not known 
 
 ![7](https://user-images.githubusercontent.com/54302910/63640985-90fe8600-c6c4-11e9-9995-8a78d7a0509a.jpg)
 
+In addition to water, mechanical, and candle clocks, **Incense clocks** were used in the Far East and were fashioned in several different forms. Incense clocks were first used in China around the 6th century; in Japan, one still exists in the Shōsōin, although its characters are not Chinese, but Devanagari. Due to their frequent use of Devanagari characters, suggestive of their use in Buddhist ceremonies, Edward H. Schafer speculated that incense clocks were invented in India. Although similar to the candle clock, incense clocks burned evenly and without a flame; therefore, they were more accurate and safer for indoor use
+
+![08](https://user-images.githubusercontent.com/54302910/63641151-1daa4380-c6c7-11e9-8a96-7c08212814ba.jpg)
+
 
 
 
