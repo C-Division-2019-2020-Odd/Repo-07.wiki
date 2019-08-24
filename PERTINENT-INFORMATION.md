@@ -42,7 +42,7 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
  By Tim Lambert
 The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.
 
-** ### Ancient Egyptian 'shadow clock' or 'sundial'**
+### **Ancient Egyptian 'shadow clock' or 'sundial' **
 
 ![10](https://user-images.githubusercontent.com/54302910/63640814-935fe080-c6c2-11e9-8cab-693963b36ee6.jpg)
 
