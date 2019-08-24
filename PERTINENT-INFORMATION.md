@@ -2,7 +2,7 @@
 
 A _**CLOCK**_ is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
-![clock](https://user-images.githubusercontent.com/54302910/63638981-3ce7a780-c6ac-11e9-8a74-ca8ef296d010.jpg)
+![71GUIkreVwL _SX425_](https://user-images.githubusercontent.com/54302910/63639482-2728b100-c6b1-11e9-81e7-ce0a1f40ca0d.jpg)
 
 The term clock was used for a striking clock, while a clock that did not strike the hours audibly was called a **Timepiece**. The timekeeping element in every modern clock is a harmonic oscillator, a physical object (resonator) that vibrates or oscillates at a particular frequency This object can be a pendulum, a tuning fork, a quartz crystal, or the vibration of electrons in atoms as they emit microwaves.
 
