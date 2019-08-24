@@ -1,3 +1,5 @@
+
+***
 # **CLOCK**
 
 A **CLOCK** is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
@@ -43,6 +45,7 @@ Basically, there are many types of clocks. Here are a few of them.
 
 
 
+_
 
 
 
@@ -52,4 +55,5 @@ Basically, there are many types of clocks. Here are a few of them.
 
 
 
-                                                                                                                                                  
+
+                                                                                                                
