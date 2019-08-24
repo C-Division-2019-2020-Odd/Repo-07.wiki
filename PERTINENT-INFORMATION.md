@@ -12,7 +12,7 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 Basically, there are many types of clocks. Here are a few of them.
 * HOURGLASS CLOCK
 
-![1](https://user-images.githubusercontent.com/54302910/63640322-52fd6400-c6bc-11e9-8235-894d9ed1800c.jpg)
+!![1](https://user-images.githubusercontent.com/54302910/63640383-4c232100-c6bd-11e9-825c-1236bde85a39.jpg)
 
 * ATOMIC CLOCK
 
