@@ -92,4 +92,5 @@ Some brief videos about the working and parts of a clock
 12. [Disassembly](https://www.youtube.com/watch?v=2S93zyYnJts)
 13. [Main Spring and Spring winder](https://www.youtube.com/watch?v=25b7rzWvS-o)
 14. [REassembly](https://www.youtube.com/watch?v=sCRm6uWKUCE)
+15. [Putting The Clock To Test](https://www.youtube.com/watch?v=XgnvYfPVedY)
                                                                                                                 
