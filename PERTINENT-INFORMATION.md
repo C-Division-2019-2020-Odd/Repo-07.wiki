@@ -85,5 +85,6 @@ Some brief videos about the working and parts of a clock
 5. [The Time Source](https://www.youtube.com/watch?v=pldYfWJpqPo)
 6. [The Oscillation](https://www.youtube.com/watch?v=45fBP43o99w)
 7. [The Wheel OR Gear](https://www.youtube.com/watch?v=yS_vIr4PvaA)
+8. [Movement](https://www.youtube.com/watch?v=rpSQavMmSY0)
 
                                                                                                                 
