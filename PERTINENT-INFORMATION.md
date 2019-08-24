@@ -11,11 +11,14 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 ## TYPES OF CLOCKS.
 Basically, there are many types of clocks. Here are a few of them.
 * HOURGLASS CLOCK
+
 ![1](https://user-images.githubusercontent.com/54302910/63640322-52fd6400-c6bc-11e9-8235-894d9ed1800c.jpg)
 
- *ATOMIC CLOCK
+* ATOMIC CLOCK
 
-![](https://assets.fishersci.com/TFS-Assets/CCG/Control-Company/product-images/1087CC.jpg-650.jpg)
+![1087CC jpg-650](https://user-images.githubusercontent.com/54302910/63640351-d0c16f80-c6bc-11e9-827e-780596890f29.jpg)
+
+
 * PENDULUM CLOCK
 
 
