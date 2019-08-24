@@ -81,5 +81,6 @@ Some brief videos about the working and parts of a clock
 1. [How a clock works](https://www.youtube.com/watch?v=lDZHlcjQnOo)
 2. [The Going Train](https://www.youtube.com/watch?v=OWtvbCOkIMM)
 3. [The Power Source](https://www.youtube.com/watch?v=Setu1wdFJ7s)
+4. [The Escapement](https://www.youtube.com/watch?v=fmifV0xL8GI)
 
                                                                                                                 
