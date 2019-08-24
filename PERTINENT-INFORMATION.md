@@ -40,26 +40,29 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 ## **History**
 
  By Tim Lambert
-The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.
-
 ### **Ancient Egyptian 'shadow clock' or 'sundial'**
 
 ![10](https://user-images.githubusercontent.com/54302910/63640814-935fe080-c6c2-11e9-8cab-693963b36ee6.jpg)
 
-**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and in Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.
+The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.
+
 ### **Egyptian 'Water Clock' made by 'Alabaster'**
 
 ![7](https://user-images.githubusercontent.com/54302910/63640985-90fe8600-c6c4-11e9-9995-8a78d7a0509a.jpg)
 
-In addition to water, mechanical, and candle clocks, **Incense clocks** were used in the Far East and were fashioned in several different forms. Incense clocks were first used in China around the 6th century; in Japan, one still exists in the Shōsōin, although its characters are not Chinese, but Devanagari. Due to their frequent use of Devanagari characters, suggestive of their use in Buddhist ceremonies, Edward H. Schafer speculated that incense clocks were invented in India. Although similar to the candle clock, incense clocks burned evenly and without a flame; therefore, they were more accurate and safer for indoor use
-### **Chinese Incesense Clock**
+**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and in Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.
+
+### **Chinese Incense Clock**
 
 ![08](https://user-images.githubusercontent.com/54302910/63641151-1daa4380-c6c7-11e9-8a96-7c08212814ba.jpg)
 
-In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn al-Shatir in the early 14th century.
+In addition to water, mechanical, and candle clocks, **Incense clocks** were used in the Far East and were fashioned in several different forms. Incense clocks were first used in China around the 6th century; in Japan, one still exists in the Shōsōin, although its characters are not Chinese, but Devanagari. Due to their frequent use of Devanagari characters, suggestive of their use in Buddhist ceremonies, Edward H. Schafer speculated that incense clocks were invented in India. Although similar to the candle clock, incense clocks burned evenly and without a flame; therefore, they were more accurate and safer for indoor use
+
 ### **Prague Astronomical clock**
 
 ![02](https://user-images.githubusercontent.com/54302910/63641239-a7a6dc00-c6c8-11e9-9b7b-8b694f1802de.jpg)
+
+In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn al-Shatir in the early 14th century.
 
 
 
