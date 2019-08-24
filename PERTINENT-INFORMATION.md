@@ -8,10 +8,10 @@ A **CLOCK** is an instrument used to measure, keep, and indicate time. The clock
 
 The term clock was used for a striking clock, while a clock that did not strike the hours audibly was called a **Timepiece**. The timekeeping element in every modern clock is a harmonic oscillator, a physical object (resonator) that vibrates or oscillates at a particular frequency This object can be a pendulum, a tuning fork, a quartz crystal, or the vibration of electrons in atoms as they emit microwaves.
 
-Clocks have different ways of displaying the time. Analog clocks indicate time with a traditional clock face, with moving hands. Digital clocks display a numeric representation of time. Two numbering systems are in use; 24-hour time notation and 12-hour notation. Most digital clocks use electronic mechanisms and LCD, LED, or VFD displays. For the blind and use over telephones, speaking clocks state the time audibly in words. There are also clocks for the blind that have displays that can be read by touch. **The study of timekeeping is known as Horology**
+Clocks have different ways of displaying the time. Analog clocks indicate time with a traditional clock face, with moving hands. Digital clocks display a numeric representation of time. Two numbering systems are in use; 24-hour time notation and 12-hour notation. Most digital clocks use electronic mechanisms and LCD, LED, or VFD displays. For the blind and use over telephones, speaking clocks state the time audibly in words. There are also clocks for the blind that have displays that can be read by touch. **The study of timekeeping is known as Horology**[1][2][3][4]
 
 ## TYPES OF CLOCKS
- Basically, there are many types of clocks. Here are a few of them.
+ There are many types of clocks. Here are a few of them.
 * ### HOURGLASS CLOCK
 
 !![1](https://user-images.githubusercontent.com/54302910/63640383-4c232100-c6bd-11e9-825c-1236bde85a39.jpg)
@@ -44,33 +44,31 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 
 ![10](https://user-images.githubusercontent.com/54302910/63640814-935fe080-c6c2-11e9-8cab-693963b36ee6.jpg)
 
-The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.
+The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.[5][6]
 
 ### **Egyptian 'Water Clock'**
 
 ![7](https://user-images.githubusercontent.com/54302910/63640985-90fe8600-c6c4-11e9-9995-8a78d7a0509a.jpg)
 
-**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.
+**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.[7][8]
 
 ### **Chinese Incense Clock**
 
 ![08](https://user-images.githubusercontent.com/54302910/63641151-1daa4380-c6c7-11e9-8a96-7c08212814ba.jpg)
 
-In addition to water, mechanical, and candle clocks, **Incense clocks** were used in the Far East and were fashioned in several different forms. Incense clocks were first used in China around the 6th century; in Japan, one still exists in the Shōsōin, although its characters are not Chinese, but Devanagari. Due to their frequent use of Devanagari characters, suggestive of their use in Buddhist ceremonies, Edward H. Schafer speculated that incense clocks were invented in India. Although similar to the candle clock, incense clocks burned evenly and without a flame; therefore, they were more accurate and safer for indoor use
+In addition to water, mechanical, and candle clocks, **Incense clocks** were used in the Far East and were fashioned in several different forms. Incense clocks were first used in China around the 6th century; in Japan, one still exists in the Shōsōin, although its characters are not Chinese, but Devanagari. Due to their frequent use of Devanagari characters, suggestive of their use in Buddhist ceremonies, Edward H. Schafer speculated that incense clocks were invented in India. Although similar to the candle clock, incense clocks burned evenly and without a flame; therefore, they were more accurate and safer for indoor use[9]
 
 ### **Prague Astronomical clock**
 
 ![02](https://user-images.githubusercontent.com/54302910/63641239-a7a6dc00-c6c8-11e9-9b7b-8b694f1802de.jpg)
 
-In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn al-Shatir in the early 14th century.
+In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn al-Shatir in the early 14th century.[10]
 
 ### **Pendulum**
 
 ![Regulator002 jpg944910e4-6fbb-4d70-9f3d-ef83ec113c0aOriginal](https://user-images.githubusercontent.com/54302910/63641454-6b757a80-c6cc-11e9-97e7-4b67793ec40b.jpg)
 
-The next development in accuracy occurred after 1656 with the invention of the pendulum clock. Galileo had the idea to use a swinging bob to regulate the motion of a time-telling device earlier in the 17th century. Christiaan Huygens, however, is usually credited as the inventor. He determined the mathematical formula that related pendulum length to time (about 99.4 cm or 39.1 inches for the one-second movement) and had the first pendulum-driven clock made. The first model clock was built in 1657 in the Hague, but it was in England that the idea was taken up.[41] The longcase clock (also known as the grandfather clock) was created to house the pendulum and works by the English clockmaker William Clement in 1670 or 1671. It was also at this time that clock cases began to be made of wood and clock faces to utilize enamel as well as hand-painted ceramics
-
-
+The next development in accuracy occurred after 1656 with the invention of the pendulum clock. Galileo had the idea to use a swinging bob to regulate the motion of a time-telling device earlier in the 17th century. **Christiaan Huygens**, however, is usually credited as the inventor. He determined the mathematical formula that related pendulum length to time (about 99.4 cm or 39.1 inches for the one-second movement) and had the first pendulum-driven clock made. The first model clock was built in 1657 in the Hague, but it was in England that the idea was taken up.[41] The longcase clock (also known as the grandfather clock) was created to house the pendulum and works by the English clockmaker William Clement in 1670 or 1671. It was also at this time that clock cases began to be made of wood and clock faces to utilize enamel as well as hand-painted ceramics[11]
 
 
 
