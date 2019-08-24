@@ -25,8 +25,7 @@ Basically, there are many types of clocks. Here are a few of them.
 
 * QUARTZ CLOCK
 
-  
-![](https://images-na.ssl-images-amazon.com/images/I/71YDEnms52L._SX425_.jpg)
+![3](https://user-images.githubusercontent.com/54302910/63640440-0450c980-c6be-11e9-9500-1451b3a7956a.jpg)
 
 * BALLOON CLOCK
 
