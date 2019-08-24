@@ -78,8 +78,9 @@ The next development in accuracy occurred after 1656 with the invention of the p
 
 ## **PARTS OF A MECHANICAL CLOCK OR MECHANISM OF A CLOCK**
 Some brief videos about the working and parts of a clock by
-## **NATIONAL WATCH AND CLOCK MUSEUM**
- **http://www.nawcc.org/**
+
+### **NATIONAL WATCH AND CLOCK MUSEUM**
+
 1. [How a clock works](https://www.youtube.com/watch?v=lDZHlcjQnOo)
 2. [The Going Train](https://www.youtube.com/watch?v=OWtvbCOkIMM)
 3. [The Power Source](https://www.youtube.com/watch?v=Setu1wdFJ7s)
@@ -95,7 +96,8 @@ Some brief videos about the working and parts of a clock by
 13. [Main Spring And Spring winder](https://www.youtube.com/watch?v=25b7rzWvS-o)
 14. [REassembly](https://www.youtube.com/watch?v=sCRm6uWKUCE)
 15. [Putting The Clock To Test](https://www.youtube.com/watch?v=XgnvYfPVedY)
-16. [Setting The Rate](https://www.youtube.com/watch?v=VExxnX970jM)
+16. [Setting The Rate](https://www.youtube.com/watch?v=VExxnX970jM) 
+     For More Details Do Visit **http://www.nawcc.org/**
                                                                                
 
 
