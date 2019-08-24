@@ -88,5 +88,6 @@ Some brief videos about the working and parts of a clock
 8. [Movement](https://www.youtube.com/watch?v=rpSQavMmSY0)
 9. [The Motion Works](https://www.youtube.com/watch?v=183d0_ycT_4)
 10. [The Escapement Theory](https://www.youtube.com/watch?v=SUuv0_gHQQs)
+11. [Deadbeat Escapement](https://www.youtube.com/watch?v=RgaqRqIgq14)
 
                                                                                                                 
