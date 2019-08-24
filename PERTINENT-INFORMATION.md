@@ -33,7 +33,9 @@ Basically, there are many types of clocks. Here are a few of them.
 
 * CANDLE CLOCK
 
-![](https://thisiscolossal.com/wp-content/uploads/2011/03/candle_clock.jpg)
+![5](https://user-images.githubusercontent.com/54302910/63640519-0404fe00-c6bf-11e9-9b60-22f630711982.jpg)
+
+
 
 
 
