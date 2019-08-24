@@ -95,4 +95,7 @@ Some brief videos about the working and parts of a clock by
 14. [REassembly](https://www.youtube.com/watch?v=sCRm6uWKUCE)
 15. [Putting The Clock To Test](https://www.youtube.com/watch?v=XgnvYfPVedY)
 16. [Setting The Rate](https://www.youtube.com/watch?v=VExxnX970jM)
-                                                                                                                
+                                                                               
+(http://www.nawcc.org/index.php/member)
+
+                                 
