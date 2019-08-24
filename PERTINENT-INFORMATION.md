@@ -26,7 +26,7 @@ Basically, there are many types of clocks. Here are a few of them.
   
 ![](https://images-na.ssl-images-amazon.com/images/I/71YDEnms52L._SX425_.jpg)
 # ARE WE TEXTING HERE?? CAUSE IF WE R.. ITS DAMN COOL 
-
+# CAN WE PLZ STOP TEXTING HERE AND GET BACK TO WORK .....:)BY THE WAT ITS KINDA COOL
 
 
 
