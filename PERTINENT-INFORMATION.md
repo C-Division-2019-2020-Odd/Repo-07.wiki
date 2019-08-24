@@ -1,5 +1,5 @@
+# **NEED STATEMENT**
 
-***
 # **CLOCK**
 
 A **CLOCK** is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
@@ -70,13 +70,10 @@ In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, a
 
 The next development in accuracy occurred after 1656 with the invention of the pendulum clock. Galileo had the idea to use a swinging bob to regulate the motion of a time-telling device earlier in the 17th century. **Christiaan Huygens**, however, is usually credited as the inventor. He determined the mathematical formula that related pendulum length to time (about 99.4 cm or 39.1 inches for the one-second movement) and had the first pendulum-driven clock made. The first model clock was built in 1657 in the Hague, but it was in England that the idea was taken up. The longcase clock (also known as the grandfather clock) was created to house the pendulum and works by the English clockmaker William Clement in 1670 or 1671. It was also at this time that clock cases began to be made of wood and clock faces to utilize enamel as well as hand-painted ceramics[11]
 
-# **NEED STATEMENT**
-
-
-
 
 
 ## **PARTS OF A MECHANICAL CLOCK OR MECHANISM OF A CLOCK**
+
 Some brief videos about the working and parts of a clock by
 
 ### **NATIONAL WATCH AND CLOCK MUSEUM**
