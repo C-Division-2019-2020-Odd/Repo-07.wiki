@@ -46,11 +46,11 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 
 The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.
 
-### **Egyptian 'Water Clock' made by 'Alabaster'**
+### **Egyptian 'Water Clock'**
 
 ![7](https://user-images.githubusercontent.com/54302910/63640985-90fe8600-c6c4-11e9-9995-8a78d7a0509a.jpg)
 
-**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and in Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.
+**Water clocks** are one of the oldest time-measuring instruments. They were invented in ancient Egypt. The bowl-shaped outflow is the simplest form of a water clock and is known to have existed in Babylon and Egypt around the 16th century BC. Other regions of the world, including India and China, also have early evidence of water clocks, but the earliest dates are less certain. Some authors, however, claim that water clocks appeared in China as early as 4000 BC.
 
 ### **Chinese Incense Clock**
 
@@ -62,7 +62,7 @@ In addition to water, mechanical, and candle clocks, **Incense clocks** were use
 
 ![02](https://user-images.githubusercontent.com/54302910/63641239-a7a6dc00-c6c8-11e9-9b7b-8b694f1802de.jpg)
 
-In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn al-Shatir in the early 14th century.
+In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, and astronomer Su Song created a water-driven astronomical clock for his clock-tower of Kaifeng City. Su Song is noted for having incorporated an escapement mechanism and earliest known endless power-transmitting chain drive for his clock-tower and armillary sphere to function. Contemporary Muslim astronomers and engineers also constructed a variety of highly accurate astronomical clocks for use in their observatories, such as the castle clock (a water-powered astronomical clock) by Al-Jazari in 1206, and the astrolabic clock by Ibn alShatir in the early 14th century.
 
 
 
