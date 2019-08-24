@@ -33,8 +33,15 @@ Basically, there are many types of clocks. Here are a few of them.
 
 ![](https://thisiscolossal.com/wp-content/uploads/2011/03/candle_clock.jpg)
 
+* ASTRONOMICAL CLOCK
+
+![](https://inteng-storage.s3.amazonaws.com/images/MARCH/sizes/prague-astronomical-clock_resize_md.jpg)
 
 
+* INCENSE CLOCK  
+
+
+![](https://i.pinimg.com/originals/52/84/98/52849839cdc05602b317f980ad463f43.jpg)
 
 
 
