@@ -79,6 +79,6 @@ The next development in accuracy occurred after 1656 with the invention of the p
 ## **PARTS OF A MECHANICAL CLOCK OR MECHANISM OF A CLOCK**
 
 
-
+[How a clock works](https://www.youtube.com/watch?v=lDZHlcjQnOo)
 
                                                                                                                 
