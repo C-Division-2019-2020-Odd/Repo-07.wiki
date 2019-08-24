@@ -76,4 +76,9 @@ The next development in accuracy occurred after 1656 with the invention of the p
 
 
 
+##**PARTS OF A MECHANICAL CLOCK**
+
+
+
+
                                                                                                                 
