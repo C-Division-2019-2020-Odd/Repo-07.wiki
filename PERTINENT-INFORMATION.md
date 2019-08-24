@@ -90,7 +90,8 @@ Some brief videos about the working and parts of a clock
 10. [The Escapement Theory](https://www.youtube.com/watch?v=SUuv0_gHQQs)
 11. [Deadbeat Escapement](https://www.youtube.com/watch?v=RgaqRqIgq14)
 12. [Disassembly](https://www.youtube.com/watch?v=2S93zyYnJts)
-13. [Main Spring and Spring winder](https://www.youtube.com/watch?v=25b7rzWvS-o)
+13. [Main Spring And Spring winder](https://www.youtube.com/watch?v=25b7rzWvS-o)
 14. [REassembly](https://www.youtube.com/watch?v=sCRm6uWKUCE)
 15. [Putting The Clock To Test](https://www.youtube.com/watch?v=XgnvYfPVedY)
+16. [Setting The Rate](https://www.youtube.com/watch?v=VExxnX970jM)
                                                                                                                 
