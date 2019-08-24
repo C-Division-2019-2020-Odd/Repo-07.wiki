@@ -11,10 +11,10 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 # TYPES OF CLOCKS.
 Basically there are many types of clocks. Here are a few of them.
 * HOURGLASS CLOCK
-
-
-
-
+* ELECTRIC CLOCK
+* ATOMIC CLOCK
+* PENDULUM CLOCK
+* QUARTZ CLOCK
 
 
 
