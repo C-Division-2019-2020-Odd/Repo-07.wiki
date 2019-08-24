@@ -16,6 +16,7 @@ Basically, there are many types of clocks. Here are a few of them.
 * PENDULUM CLOCK
 * QUARTZ CLOCK
 
+# ARE WE TEXTING HERE?? CAUSE IF WE R.. ITS DAMN COOL
 
 
 
