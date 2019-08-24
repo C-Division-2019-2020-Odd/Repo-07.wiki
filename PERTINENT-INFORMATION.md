@@ -25,7 +25,7 @@ Basically, there are many types of clocks. Here are a few of them.
   
 ![](https://images-na.ssl-images-amazon.com/images/I/71YDEnms52L._SX425_.jpg)
 
-*BALLOON CLOCK
+* BALLOON CLOCK
 
 ![](https://cdn.shopify.com/s/files/1/0208/0948/products/nest_hotairballoon_clock_grey_LR_large.jpg?v=1549583871)
 
