@@ -77,7 +77,8 @@ The next development in accuracy occurred after 1656 with the invention of the p
 
 
 ## **PARTS OF A MECHANICAL CLOCK OR MECHANISM OF A CLOCK**
-Some brief videos about the working and parts of a clock
+Some brief videos about the working and parts of a clock by
+## **NATIONAL WATCH AND CLOCK MUSEUM**
 1. [How a clock works](https://www.youtube.com/watch?v=lDZHlcjQnOo)
 2. [The Going Train](https://www.youtube.com/watch?v=OWtvbCOkIMM)
 3. [The Power Source](https://www.youtube.com/watch?v=Setu1wdFJ7s)
