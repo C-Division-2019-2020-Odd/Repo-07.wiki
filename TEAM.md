@@ -1,0 +1,29 @@
+# **History of a mechanical clock**
+Clock was invented by Christian Huygens
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                   
