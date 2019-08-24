@@ -17,7 +17,7 @@ Basically, there are many types of clocks. Here are a few of them.
 * QUARTZ CLOCK
 
 
-
+# DUDE I AIN'T DOING ANYTHING I'M JUST WATCHING WHAT YOU'RE DOING
 
 
 
