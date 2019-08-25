@@ -69,10 +69,32 @@ In the 11th century, the Song dynasty Chinese horologist, mechanical engineer, a
 ![Regulator002 jpg944910e4-6fbb-4d70-9f3d-ef83ec113c0aOriginal](https://user-images.githubusercontent.com/54302910/63641454-6b757a80-c6cc-11e9-97e7-4b67793ec40b.jpg)
 
 The next development in accuracy occurred after 1656 with the invention of the pendulum clock. Galileo had the idea to use a swinging bob to regulate the motion of a time-telling device earlier in the 17th century. **Christiaan Huygens**, however, is usually credited as the inventor. He determined the mathematical formula that related pendulum length to time (about 99.4 cm or 39.1 inches for the one-second movement) and had the first pendulum-driven clock made. The first model clock was built in 1657 in the Hague, but it was in England that the idea was taken up. The longcase clock (also known as the grandfather clock) was created to house the pendulum and works by the English clockmaker William Clement in 1670 or 1671. It was also at this time that clock cases began to be made of wood and clock faces to utilize enamel as well as hand-painted ceramics[11]
+### **AN OVERVIEW OF PARTS OF MECHANICAL CLOCK**
+
+![](https://i.pinimg.com/474x/0e/a2/98/0ea298e4dd01442c57284543785a5100--clock-repair-gear-clock.jpg)
+
+## 1.**Power Source**
+
+In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
+In electric clocks, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running if it is unplugged temporarily from the wall or during a power outage. Battery-powered analog wall clocks are available that operate over 15 years between battery changes
+
+### **Battries**
+
+![3521-00](https://user-images.githubusercontent.com/54302910/63648194-a5d12d00-c749-11e9-8528-ca41117e97eb.jpg)
+                                 
+### **Sprocket**
+
+![roller-chain-sprocket-500x500](https://user-images.githubusercontent.com/54302910/63648237-66efa700-c74a-11e9-8bee-cb707e553aa6.jpg)
+
+### **Tunning Key**
+
+![Lot-of-7-antique-brass-clock-keys-WATERBURY](https://user-images.githubusercontent.com/54302910/63648251-94d4eb80-c74a-11e9-8e29-fd355021d18c.jpg)
+
+### 2.**
 
 
 
-## **PARTS OF A MECHANICAL CLOCK OR MECHANISM OF A CLOCK**
+## MECHANISM OF A CLOCK 
 
 Some brief videos about the working and parts of a clock by
 
@@ -97,25 +119,3 @@ Some brief videos about the working and parts of a clock by
 
  For More Details Do Visit **http://www.nawcc.org/**
                                                                                
-### **AN OVERVIEW OF PARTS OF MECHANICAL CLOCK**
-
-![](https://i.pinimg.com/474x/0e/a2/98/0ea298e4dd01442c57284543785a5100--clock-repair-gear-clock.jpg)
-
-## 1.**Power Source**
-
-In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
-In electric clocks, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running if it is unplugged temporarily from the wall or during a power outage. Battery-powered analog wall clocks are available that operate over 15 years between battery changes
-
-### **Battries**
-
-![3521-00](https://user-images.githubusercontent.com/54302910/63648194-a5d12d00-c749-11e9-8528-ca41117e97eb.jpg)
-                                 
-### **Sprocket**
-
-![roller-chain-sprocket-500x500](https://user-images.githubusercontent.com/54302910/63648237-66efa700-c74a-11e9-8bee-cb707e553aa6.jpg)
-
-### **Tunning Key**
-
-![Lot-of-7-antique-brass-clock-keys-WATERBURY](https://user-images.githubusercontent.com/54302910/63648251-94d4eb80-c74a-11e9-8e29-fd355021d18c.jpg)
-
-### 2.**
