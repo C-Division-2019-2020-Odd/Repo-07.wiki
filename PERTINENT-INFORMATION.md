@@ -101,7 +101,7 @@ Some brief videos about the working and parts of a clock by
 
 ![](https://i.pinimg.com/474x/0e/a2/98/0ea298e4dd01442c57284543785a5100--clock-repair-gear-clock.jpg)
 
-1. ## **Power Source**
+## 1.**Power Source**
 
 In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 In electric clocks, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running if it is unplugged temporarily from the wall or during a power outage. Battery-powered analog wall clocks are available that operate over 15 years between battery changes
@@ -110,3 +110,6 @@ In electric clocks, the power source is either a battery or the AC power line. I
 
 ![3521-00](https://user-images.githubusercontent.com/54302910/63648194-a5d12d00-c749-11e9-8528-ca41117e97eb.jpg)
                                  
+### **Sprocket**
+
+![roller-chain-sprocket-500x500](https://user-images.githubusercontent.com/54302910/63648237-66efa700-c74a-11e9-8bee-cb707e553aa6.jpg)
