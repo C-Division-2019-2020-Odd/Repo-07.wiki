@@ -37,7 +37,7 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 
 ![5](https://user-images.githubusercontent.com/54302910/63640519-0404fe00-c6bf-11e9-9b60-22f630711982.jpg)
 
-### **History**
+# **History**
 
  By Tim Lambert
 ### **Ancient Egyptian 'shadow clock' or 'sundial'**
@@ -90,7 +90,7 @@ In electric clocks, the power source is either a battery or the AC power line. I
 
 ![Lot-of-7-antique-brass-clock-keys-WATERBURY](https://user-images.githubusercontent.com/54302910/63648251-94d4eb80-c74a-11e9-8e29-fd355021d18c.jpg)
 
-### 2.**
+
 
 
 
