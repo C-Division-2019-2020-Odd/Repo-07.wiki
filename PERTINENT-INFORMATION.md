@@ -97,6 +97,7 @@ Some brief videos about the working and parts of a clock by
 
      For More Details Do Visit **http://www.nawcc.org/**
                                                                                
+### **AN OVERVIEW OF PARTS OF MECHANICAL CLOCK**
 
-
+![](https://i.pinimg.com/474x/0e/a2/98/0ea298e4dd01442c57284543785a5100--clock-repair-gear-clock.jpg)
                                  
