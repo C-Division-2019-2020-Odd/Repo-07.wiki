@@ -90,8 +90,19 @@ In electric clocks, the power source is either a battery or the AC power line. I
 
 ![Lot-of-7-antique-brass-clock-keys-WATERBURY](https://user-images.githubusercontent.com/54302910/63648251-94d4eb80-c74a-11e9-8e29-fd355021d18c.jpg)
 
+## **Oscillation**
 
+The timekeeping element in every modern clock is a harmonic oscillator, a physical object (resonator) that vibrates or oscillates repetitively at a precisely constant frequency.
 
+In mechanical clocks, this is either a **pendulum** or a balance wheel.
+In some early electronic clocks and watches such as the **Accutron**, it is a tuning fork.
+In quartz clocks and watches, it is a **quartz crystal**.
+In atomic clocks, it is the vibration of electrons in atoms as they emit **microwaves**.
+In early mechanical clocks before 1657, it was a crude balance wheel or foliot which was not a harmonic oscillator because it lacked a balance spring. As a result, they were very inaccurate, with errors of perhaps an hour a day[12]
+
+### **Pendulum**
+
+![How_to_Use_a_Pendulum_for_Making_Better_Choices_1_1200x progressive png](https://user-images.githubusercontent.com/54302910/63711698-a658e900-c859-11e9-90e5-a0850ce80f74.jpg)
 
 
 # MECHANISM OF A CLOCK 
@@ -120,14 +131,19 @@ Some brief videos about the working and parts of a clock by
  For More Details Do Visit **http://www.nawcc.org/**
                                                                                
 ## **REFERENCES**
-1.	 Dohrn-van Rossum, Gerhard (1996). History of the Hour: Clocks and Modern Temporal Orders. Univ. of Chicago Press. ISBN 978-0-226-15511-1
-2.	 Marrison, Warren (1948). "The Evolution of the Quartz Crystal Clock" (PDF). Bell System Technical Journal. 27 (3): 510–588. DOI:10.1002/j.1538-7305.1948.tb01343.x. Archived from the original (PDF) on November 10, 2014. Retrieved November 10, 2014.
-3.	Cipolla, Carlo M. (2004). Clocks and Culture, 1300 to 1700. W.W. Norton & Co. ISBN 978-0-393-32443-3.,
-4.	 White, Lynn, Jr. (1962). Medieval Technology and Social Change. UK: Oxford Univ. Press
-5.	 "How Sundials Work". The British Sundial Society. Retrieved November 10, 201
-6.	 "Ancient Sundials". North American Sundial Society. Retrieved November 10, 2014
-7.	Turner 1984,
-8.	 Cowan 1958,
-9.	 Pagani, Catherine (2001). Eastern Magnificence and European Ingenuity: Clocks of Late Imperial China. University of Michigan Press. p. 209. ISBN 0-472-11208-2. Retrieved 2008-06-21
-10.	 Dr. Kasem Ajram (1992). A miracle of Islamic Science, Appendix B. Knowledge House Publishers.
-11.	 "The History of Mechanical Pendulum Clocks and Quartz Clocks". about.com. 2012. Retrieved June 16, 2012
+1. Dohrn-van Rossum, Gerhard (1996). History of the Hour: Clocks and Modern Temporal Orders. Univ. of Chicago Press. 
+   ISBN 978-0-226-15511-1
+2. Marrison, Warren (1948). "The Evolution of the Quartz Crystal Clock" (PDF). Bell System Technical Journal. 27 (3): 510– 
+   588. DOI:10.1002/j.1538-7305.1948.tb01343.x. Archived from the original (PDF) on November 10, 2014. Retrieved November 
+   10, 2014.
+3. Cipolla, Carlo M. (2004). Clocks and Culture, 1300 to 1700. W.W. Norton & Co. ISBN 978-0-393-32443-3.,
+4.  White, Lynn, Jr. (1962). Medieval Technology and Social Change. UK: Oxford Univ. Press
+5. "How Sundials Work". The British Sundial Society. Retrieved November 10, 201
+6. "Ancient Sundials". North American Sundial Society. Retrieved November 10, 2014
+7. Turner 1984,
+8. Cowan 1958,
+9. Pagani, Catherine (2001). Eastern Magnificence and European Ingenuity: Clocks of Late Imperial China. University of 
+   Michigan Press. p. 209. ISBN 0-472-11208-2. Retrieved 2008-06-21
+10. Dr. Kasem Ajram (1992). A miracle of Islamic Science, Appendix B. Knowledge House Publishers.
+11. "The History of Mechanical Pendulum Clocks and Quartz Clocks". about.com. 2012. Retrieved June 16, 2012
+12. Milham, 1945
