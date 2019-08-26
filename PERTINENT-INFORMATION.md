@@ -104,10 +104,13 @@ In early mechanical clocks before 1657, it was a crude balance wheel or foliot w
 
 ![How_to_Use_a_Pendulum_for_Making_Better_Choices_1_1200x progressive png](https://user-images.githubusercontent.com/54302910/63711698-a658e900-c859-11e9-90e5-a0850ce80f74.jpg)
 
-## **Accutron**
+### **Accutron**
 
 ![218fork](https://user-images.githubusercontent.com/54302910/63711971-4151c300-c85a-11e9-866e-19eaf4b1a1c0.jpg)
 
+### **Quartz Crystal**
+
+![quartz-crystal-point-small_1](https://user-images.githubusercontent.com/54302910/63712117-a2799680-c85a-11e9-9169-5c9b77ca061b.jpg)
 
 
 # MECHANISM OF A CLOCK 
