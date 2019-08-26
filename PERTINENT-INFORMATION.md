@@ -112,14 +112,34 @@ In early mechanical clocks before 1657, it was a crude balance wheel or foliot w
 
 ![quartz-crystal-point-small_1](https://user-images.githubusercontent.com/54302910/63712117-a2799680-c85a-11e9-9169-5c9b77ca061b.jpg)
 
-## **Controllers**
+## 3.**Controllers**
 This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time.
 
 In mechanical clocks, this is the escapement, which gives precise pushes to the swinging pendulum or balance wheel and releases one gear tooth of the escape wheel at each swing, allowing all the clock's wheels to move forward a fixed amount with each swing.
 In electronic clocks, this is an electronic oscillator circuit that gives the vibrating quartz crystal or tuning fork tiny 'pushes' and generates a series of electrical pulses, one for each vibration of the crystal, which is called the clock signal.
-In atomic clocks, the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of cesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves. Then the microwave signal is divided by digital counters to become the clock signal
+In atomic clocks, the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of cesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves. Then the microwave signal is divided by digital counters to become the clock signal[13]
 
+## 4.**Counter Chain**
+
+This counts the pulses and adds them up to get traditional time units of seconds, minutes, hours, etc. It usually has a provision for setting the clock by manually entering the correct time into the counter.
+
+In mechanical clocks, this is done mechanically by a gear train, known as the wheel train. The gear train also has a second function; to transmit mechanical power from the power source to run the oscillator. There is a friction coupling called the 'cannon pinion' between the gears driving the hands and the rest of the clock, allowing the hands to be turned to set the time.
+In digital clocks a series of integrated circuit counters or dividers add the pulses up digitally, using binary logic. Often pushbuttons on the case allow the hour and minute counters to be incremented and decremented to set the time.[14]
+
+### **Gear Train**
+
+![maxresdefault](https://user-images.githubusercontent.com/54302910/63712976-60e9eb00-c85c-11e9-8dea-0cf30ec37968.jpg)
 # MECHANISM OF A CLOCK 
+
+### **Cannon Pinion**
+
+![IMG_20180516_153538__69618 1526485917](https://user-images.githubusercontent.com/54302910/63713138-b32b0c00-c85c-11e9-95ad-2e68c53fd303.jpg)
+
+### **Integrated Circuits**
+
+
+![integrated-circuit-500x500](https://user-images.githubusercontent.com/54302910/63713685-c25e8980-c85d-11e9-8a31-67ad530bc277.jpg)
+
 
 Some brief videos about the working and parts of a clock by
 
@@ -161,3 +181,5 @@ Some brief videos about the working and parts of a clock by
 10. Dr. Kasem Ajram (1992). A miracle of Islamic Science, Appendix B. Knowledge House Publishers.
 11. "The History of Mechanical Pendulum Clocks and Quartz Clocks". about.com. 2012. Retrieved June 16, 2012
 12. Milham, 1945
+13.Jespersen 1999
+14. Milham, 1945
