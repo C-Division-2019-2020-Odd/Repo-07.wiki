@@ -136,12 +136,10 @@ In digital clocks a series of integrated circuit counters or dividers add the pu
 
 ### **Integrated Circuits**
 
-
 ![integrated-circuit-500x500](https://user-images.githubusercontent.com/54302910/63713685-c25e8980-c85d-11e9-8a31-67ad530bc277.jpg)
 
 ## 5.**Indicators**
 This displays the count of seconds, minutes, hours, etc. in a human-readable form.
-
 The earliest mechanical clocks in the 13th century didn't have a visual indicator and signaled the time audibly by striking bells. Many clocks to this day are striking clocks which strike the hour.
 Analog clocks display time with an analog clock face, which consists of a round dial with the numbers 1 through 12, the hours in the day, around the outside. The hours are indicated with an hour hand, which makes two revolutions in a day, while the minutes are indicated by a minute hand, which makes one revolution per hour. In mechanical clocks a gear train drives the hands; in electronic clocks, the circuit produces pulses every second which drive a stepper motor and gear train, which move the hands.
 Digital clocks display the time in periodically changing digits on a digital display. A common misconception is that a digital clock is more accurate than an analog wall clock, but the indicator type is separate and apart from the accuracy of the timing source.
@@ -155,7 +153,16 @@ Talking clocks and the speaking clock services provided by telephone companies s
 
 ![3HFHQ](https://user-images.githubusercontent.com/54302910/63714270-174ecf80-c85f-11e9-97d0-dec40ddb6e52.jpg)
 
-# MECHANISM OF A CLOCK 
+## **Purpose**
+Clocks are in homes, offices and many other places; smaller ones (watches) are carried on the wrist or in a pocket; larger ones are in public places, e.g. a railway station or church. A small clock is often shown in a corner of computer displays, mobile phones, and many MP3 players.
+
+The primary purpose of a clock is to display the time. Clocks may also have the facility to make a loud alert signal at a specified time, typically to waken a sleeper at a preset time; they are referred to as alarm clocks. The alarm may start at a low volume and become louder, or have the facility to be switched off for a few minutes then resume. Alarm clocks with visible indicators are sometimes used to indicate to children too young to read the time that the time for sleep has finished; they are sometimes called training clocks.
+
+A clock mechanism may be used to control a device according to time, e.g. a central heating system, a VCR, or a time bomb (see: digital counter). Such mechanisms are usually called timers. Clock mechanisms are also used to drive devices such as solar trackers and astronomical telescopes, which have to turn at accurately controlled speeds to counteract the rotation of the Earth.
+
+
+# **MECHANISM OF A CLOCK**
+ 
 Some brief videos about the working and parts of a clock by
 
 ### **NATIONAL WATCH AND CLOCK MUSEUM**
