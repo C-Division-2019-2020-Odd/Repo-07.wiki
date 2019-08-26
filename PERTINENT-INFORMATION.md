@@ -90,7 +90,7 @@ In electric clocks, the power source is either a battery or the AC power line. I
 
 ![Lot-of-7-antique-brass-clock-keys-WATERBURY](https://user-images.githubusercontent.com/54302910/63648251-94d4eb80-c74a-11e9-8e29-fd355021d18c.jpg)
 
-## **Oscillation**
+## 2.**Oscillation**
 
 The timekeeping element in every modern clock is a harmonic oscillator, a physical object (resonator) that vibrates or oscillates repetitively at a precisely constant frequency.
 
@@ -103,6 +103,11 @@ In early mechanical clocks before 1657, it was a crude balance wheel or foliot w
 ### **Pendulum**
 
 ![How_to_Use_a_Pendulum_for_Making_Better_Choices_1_1200x progressive png](https://user-images.githubusercontent.com/54302910/63711698-a658e900-c859-11e9-90e5-a0850ce80f74.jpg)
+
+## **Accutron**
+
+![218fork](https://user-images.githubusercontent.com/54302910/63711971-4151c300-c85a-11e9-866e-19eaf4b1a1c0.jpg)
+
 
 
 # MECHANISM OF A CLOCK 
