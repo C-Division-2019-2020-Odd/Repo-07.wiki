@@ -112,6 +112,12 @@ In early mechanical clocks before 1657, it was a crude balance wheel or foliot w
 
 ![quartz-crystal-point-small_1](https://user-images.githubusercontent.com/54302910/63712117-a2799680-c85a-11e9-9169-5c9b77ca061b.jpg)
 
+## **Controllers**
+This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time.
+
+In mechanical clocks, this is the escapement, which gives precise pushes to the swinging pendulum or balance wheel and releases one gear tooth of the escape wheel at each swing, allowing all the clock's wheels to move forward a fixed amount with each swing.
+In electronic clocks, this is an electronic oscillator circuit that gives the vibrating quartz crystal or tuning fork tiny 'pushes' and generates a series of electrical pulses, one for each vibration of the crystal, which is called the clock signal.
+In atomic clocks, the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of cesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves. Then the microwave signal is divided by digital counters to become the clock signal
 
 # MECHANISM OF A CLOCK 
 
