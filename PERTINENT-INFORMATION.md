@@ -119,3 +119,15 @@ Some brief videos about the working and parts of a clock by
 
  For More Details Do Visit **http://www.nawcc.org/**
                                                                                
+## **REFERENCES**
+1.	 Dohrn-van Rossum, Gerhard (1996). History of the Hour: Clocks and Modern Temporal Orders. Univ. of Chicago Press. ISBN 978-0-226-15511-1
+2.	 Marrison, Warren (1948). "The Evolution of the Quartz Crystal Clock" (PDF). Bell System Technical Journal. 27 (3): 510–588. DOI:10.1002/j.1538-7305.1948.tb01343.x. Archived from the original (PDF) on November 10, 2014. Retrieved November 10, 2014.
+3.	Cipolla, Carlo M. (2004). Clocks and Culture, 1300 to 1700. W.W. Norton & Co. ISBN 978-0-393-32443-3.,
+4.	 White, Lynn, Jr. (1962). Medieval Technology and Social Change. UK: Oxford Univ. Press
+5.	 "How Sundials Work". The British Sundial Society. Retrieved November 10, 201
+6.	 "Ancient Sundials". North American Sundial Society. Retrieved November 10, 2014
+7.	Turner 1984,
+8.	 Cowan 1958,
+9.	 Pagani, Catherine (2001). Eastern Magnificence and European Ingenuity: Clocks of Late Imperial China. University of Michigan Press. p. 209. ISBN 0-472-11208-2. Retrieved 2008-06-21
+10.	 Dr. Kasem Ajram (1992). A miracle of Islamic Science, Appendix B. Knowledge House Publishers.
+11.	 "The History of Mechanical Pendulum Clocks and Quartz Clocks". about.com. 2012. Retrieved June 16, 2012
