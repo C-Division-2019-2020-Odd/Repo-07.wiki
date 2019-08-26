@@ -129,7 +129,6 @@ In digital clocks a series of integrated circuit counters or dividers add the pu
 ### **Gear Train**
 
 ![maxresdefault](https://user-images.githubusercontent.com/54302910/63712976-60e9eb00-c85c-11e9-8dea-0cf30ec37968.jpg)
-# MECHANISM OF A CLOCK 
 
 ### **Cannon Pinion**
 
@@ -140,7 +139,23 @@ In digital clocks a series of integrated circuit counters or dividers add the pu
 
 ![integrated-circuit-500x500](https://user-images.githubusercontent.com/54302910/63713685-c25e8980-c85d-11e9-8a31-67ad530bc277.jpg)
 
+## 5.**Indicators**
+This displays the count of seconds, minutes, hours, etc. in a human-readable form.
 
+The earliest mechanical clocks in the 13th century didn't have a visual indicator and signaled the time audibly by striking bells. Many clocks to this day are striking clocks which strike the hour.
+Analog clocks display time with an analog clock face, which consists of a round dial with the numbers 1 through 12, the hours in the day, around the outside. The hours are indicated with an hour hand, which makes two revolutions in a day, while the minutes are indicated by a minute hand, which makes one revolution per hour. In mechanical clocks a gear train drives the hands; in electronic clocks, the circuit produces pulses every second which drive a stepper motor and gear train, which move the hands.
+Digital clocks display the time in periodically changing digits on a digital display. A common misconception is that a digital clock is more accurate than an analog wall clock, but the indicator type is separate and apart from the accuracy of the timing source.
+Talking clocks and the speaking clock services provided by telephone companies speak the time audibly, using either recorded or digitally synthesized voices.
+
+### **Analog Clock**
+
+![41Hhei6vtZL _SX425_](https://user-images.githubusercontent.com/54302910/63714124-bb844680-c85e-11e9-8e72-7dd5bd98a6e2.jpg)
+
+### **Digital Clock**
+
+![3HFHQ](https://user-images.githubusercontent.com/54302910/63714270-174ecf80-c85f-11e9-97d0-dec40ddb6e52.jpg)
+
+# MECHANISM OF A CLOCK 
 Some brief videos about the working and parts of a clock by
 
 ### **NATIONAL WATCH AND CLOCK MUSEUM**
