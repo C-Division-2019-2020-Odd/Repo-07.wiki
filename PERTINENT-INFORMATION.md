@@ -1,4 +1,5 @@
 # **NEED STATEMENT**
+An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology.  
 
 # **CLOCK**
 
@@ -14,7 +15,7 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
  There are many types of clocks. Here are a few of them.
 * ### HOURGLASS CLOCK
 
-!![1](https://user-images.githubusercontent.com/54302910/63640383-4c232100-c6bd-11e9-825c-1236bde85a39.jpg)
+![](https://www.maxpixel.net/Hourglass-Clock-Glass-Items-Antique-Timer-3347849)
 
 * ###  ATOMIC CLOCK
 
