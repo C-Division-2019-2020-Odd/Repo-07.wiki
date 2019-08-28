@@ -15,37 +15,36 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
  There are many types of clocks. Here are a few of them.
 * ### HOURGLASS CLOCK
 
+![](https://cdn12.picryl.com/photo/2016/12/31/time-clock-hourglass-places-monuments-6f6132-1024.jpg)
 
-![](https://www.maxpixel.net/static/photo/1x/Hourglass-Clock-Glass-Items-Antique-Timer-3347849.jpg)
+
 
 
 * ###  ATOMIC CLOCK
 
-![1087CC jpg-650](https://user-images.githubusercontent.com/54302910/63640351-d0c16f80-c6bc-11e9-827e-780596890f29.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVMND_erM5iV62kNU4I61_8kr0owV7xh9XKnpDjqRBsm3hwDC)
 
 
 * ###  PENDULUM CLOCK
-
-![2](https://user-images.githubusercontent.com/54302910/63640412-a45a2300-c6bd-11e9-8680-f70b59d29e61.jpg)
+![](https://live.staticflickr.com/2818/33365428520_a978a9ee42.jpg)
 
 * ###  QUARTZ CLOCK
 
-![3](https://user-images.githubusercontent.com/54302910/63640440-0450c980-c6be-11e9-9500-1451b3a7956a.jpg)
+![](https://static.grainger.com/rp/s/is/image/Grainger/32TM34_AS01?$zmmain$)
 
 * ###  BALLOON CLOCK
-
-![4](https://user-images.githubusercontent.com/54302910/63640476-66113380-c6be-11e9-8610-1b697d051e20.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Antique_balloon_clock%2C_Forbidden_City%2C_Beijing%2C_China_%281386774402%29.jpg/180px-Antique_balloon_clock%2C_Forbidden_City%2C_Beijing%2C_China_%281386774402%29.jpg)
 
 * ###  CANDLE CLOCK
 
-![5](https://user-images.githubusercontent.com/54302910/63640519-0404fe00-c6bf-11e9-9b60-22f630711982.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Kerzenuhr.jpg/360px-Kerzenuhr.jpg)
 
 # **History**
 
  By Tim Lambert
 ### **Ancient Egyptian 'shadow clock' or 'sundial'**
 
-![10](https://user-images.githubusercontent.com/54302910/63640814-935fe080-c6c2-11e9-8cab-693963b36ee6.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Sundial_2r.jpg)
 
 The earliest method of telling the time of day was the sundial. It is not known when the sundial was invented but they were certainly used in Ancient Egypt and Ancient Iraq. They are also mentioned in the Old Testament. Other ancient civilizations such as the Greeks and the Romans also used sundials. Over time sundials gradually became more accurate and they remained a common way of telling the time until the early 19th century.[5][6]
 
