@@ -15,7 +15,9 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
  There are many types of clocks. Here are a few of them.
 * ### HOURGLASS CLOCK
 
-![](https://www.maxpixel.net/Hourglass-Clock-Glass-Items-Antique-Timer-3347849)
+
+![](https://www.maxpixel.net/static/photo/1x/Hourglass-Clock-Glass-Items-Antique-Timer-3347849.jpg)
+
 
 * ###  ATOMIC CLOCK
 
