@@ -212,8 +212,3 @@ Some brief videos about the working and parts of a clock by
 12. Milham, 1945
 13.Jespersen 1999
 14. Milham, 1945
-
-## **functional decomposition of mechanical clock**
-
-1. Rotation of minute,hour and seconds hand of clock. 
-2. Intake of energy from battery
