@@ -30,8 +30,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 
 |**Objectives**|**Shape**|**Table Clock** |**Theme** | **Material**|**Score**|
 |--|--|--|--|--|--|
-|**Shape**|****|
-|**Table Clock**|
+|**Shape**|****|0|0|0|0|
+|**Table Clock**|1|
 |**Theme** |
 |**Material**|
 ### Rank of objectives
