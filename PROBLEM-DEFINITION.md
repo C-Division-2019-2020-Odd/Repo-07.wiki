@@ -18,11 +18,13 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |12 hrs or 24 hrs display?|12 hrs | Objective|
 |Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
 
+# **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
 |--|--|
 |1|Table clock|
 |2|Attracted towards kids|
 |3|12 hrs display|
+## TABLE FOR DESIGN OBJECTIVES
 
 
 |**Objectives**|**Table clock**|**Theme** |**12 hrs display** | **Score**|
@@ -32,6 +34,13 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |**12 hrs display** |0|0|****|0|
 
 ### Rank of objectives
-1.Table clock
-2.Theme
-3.12 hrs display
+* Table clock
+* Theme
+* 12 hrs display
+
+## **PROBLEM DEFINITION VERSION 1.1**
+Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time).
+
+# 
+
+ 
