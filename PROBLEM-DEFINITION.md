@@ -65,8 +65,15 @@ Design a digital table mounted clock with a suitable theme attractive to kids an
 * Budget
 
 # PROBLEM DEFINITION VERSION 1.2 
-Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and is light as possible which is rectangular in shape and has a volume of 1 ft and has a ,maximum budget of 3500 rs.
+Design a digital table-mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and as light as possible which is rectangular in shape and has a volume of 1 ft and has , a maximum budget of 3500 rs.
 
 #  1.3 Establish Functions
+1. pendulum
+2. digital display
+3. time indicator
+ 
+#  Problem definition version 1.3
 
+Design a digital table-mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and is as light as possible which is rectangular in shape and has a volume of 1 ft and has, a maximum budget of 3500 rs and has a function of digital display, time indicator and modern pendulum
+ 
  
