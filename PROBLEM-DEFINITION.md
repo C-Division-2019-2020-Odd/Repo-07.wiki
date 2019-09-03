@@ -1,29 +1,32 @@
 # **NEED DEFINITION**
 An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology. 
  
-| **Questions** | **Answers** | **These Questions help the designers to identify**|
+| **Questions** | **Answers** | **O/C/F**|
 | --|--|--|
-| What should be the size of the clock?| | Constraint|
-| What is the required shape of the clock?| | Objective |
-|Estimated budget?| | Constraint |
-|Do you need alarm in it?|  | Function|
-|Do you need pendulum?| | Objective|
-|Do the clock need to have a function such as temperature?| | Function|
-|Do you need the date to be displayed?|  | Function|
-|Should it be analog or digital?|  | Constraint|
-|Material preferred for building a clock?| |Constraint |
-|Do you need a table clock or wall mounted clock?| | Objective|
-|What other specifications?| |Objective |
-|Semi-automatic or Manual?| |Constraint|
-|12 hrs or 24 hrs display?| | Objective|
-|Any theme to relate to ?| |Objective|
+| What should be the size of the clock?|1 ft*1 ft*1 ft | Constraint|
+| What is the required shape of the clock?|Rectangular | Constraint |
+|Estimated budget?| 3500 rs| Constraint |
+|Do you need alarm in it?|No  |Objective |
+|Do you need pendulum?| Yes| Function|
+|Do the clock need to have a function such as temperature?|No |Objective|
+|Do you need the date to be displayed?| No | Objective|
+|Should it be analog or digital?| Digital | Function|
+|Material preferred for building a clock?|Whatever is available |Objective |
+|Do you need a table clock or wall mounted clock?|table clock | Objective|
+|What other specifications?| A light in weight as possible  | Constraint|
+|Semi-automatic or Manual?|Semi-automatic |Constraint|
+|12 hrs or 24 hrs display?|12 hrs | Objective|
+|Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
 
 |**SI.NO**| **Objectives** | 
 |--|--|
-|1|
-|2|
-|3|
-|**Objectives**| | | | |
+|1|Table clock|
+|2|Attracted towards kids|
+|3|12 hrs display|
+
+
+|**Objectives**|**Table clock**|**Theme** |**12 hrs display** | **Score**|
 |--|--|--|--|--|
-| |
-| |
+|**Table clock**|****|1|1|2|
+|**Theme**|0|****|1|1|
+|**12 hrs display** |0|0|****|0|
