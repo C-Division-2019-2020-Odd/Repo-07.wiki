@@ -42,7 +42,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 * Shape
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a digital table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape
+Design a table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape
 
 # **1.2 Identify constraints**
 
@@ -54,7 +54,7 @@ Design a digital table mounted clock with a suitable theme attractive to kids wi
 
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a digital table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible
+Design a table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible
    
 
 
