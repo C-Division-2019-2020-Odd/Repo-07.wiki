@@ -30,14 +30,15 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 
 |**Objectives**|**Shape**|**Table Clock** |**Theme** | **Material**|**Score**|
 |--|--|--|--|--|--|
-|**Shape**|****|0|0|0|0|
-|**Table Clock**|1|
-|**Theme** |
-|**Material**|
+|**Shape**|****|0|0|0|0|0|
+|**Table Clock**|1|****|0|1|2|
+|**Theme** |1|1|****|1||3|
+|**Material**|1|0|0|0|****|1|
 ### Rank of objectives
-* 
-* 
-* 
+* Theme
+* table Clock
+* Material
+* Shape
 
 ## **PROBLEM DEFINITION VERSION 1.1**
 Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time).
