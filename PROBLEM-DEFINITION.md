@@ -30,3 +30,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |**Table clock**|****|1|1|2|
 |**Theme**|0|****|1|1|
 |**12 hrs display** |0|0|****|0|
+
+### Rank of objectives
+1.Table clock
+2.Theme
+3.12 hrs display
