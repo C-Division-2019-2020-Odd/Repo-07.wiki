@@ -32,8 +32,9 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |--|--|--|--|--|--|
 |**Shape**|****|0|0|0|0|0|
 |**Table Clock**|1|****|0|1|2|
-|**Theme** |1|1|****|1||3|
+|**Theme** |1|1|****|1|3|
 |**Material**|1|0|0|0|****|1|
+
 ### Rank of objectives
 * Theme
 * table Clock
@@ -41,19 +42,21 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 * Shape
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time).
+Design a digital table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape
 
 # **1.2 Identify constraints**
 
 |**SI.NO**|**Constraints**|
 |--|--|
-|1||
-|2|Size|
-|3|Budget|
+|1|Size|
+|2|Budget|
+|3|Weight|
 
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a digital table-mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and as light as possible which is rectangular in shape and has a volume of 1 ft and has , a maximum budget of 3500 rs.
+Design a digital table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible
+   
+
 
 #  1.3 Establish Functions
 1. pendulum
@@ -62,6 +65,5 @@ Design a digital table-mounted clock with a suitable theme attractive to kids an
  
 #  Problem definition version 1.3
 
-Design a digital table-mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and is as light as possible which is rectangular in shape and has a volume of 1 ft and has, a maximum budget of 3500 rs and has a function of digital display, time indicator and modern pendulum
- 
+
  
