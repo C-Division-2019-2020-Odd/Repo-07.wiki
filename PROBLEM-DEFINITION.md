@@ -3,7 +3,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
  
 | **Questions** | **Answers** | **O/C/F**|
 | --|--|--|
-| What should be the size of the clock?|1 ft*1 ft*1 ft | Constraint|
+| What should be the size of the clock?|1 ft * 1 ft * 1 ft | Constraint|
 | What is the required shape of the clock?|Rectangular | Constraint |
 |Estimated budget?| 3500 rs| Constraint |
 |Do you need alarm in it?|No  |Objective |
@@ -41,6 +41,31 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## **PROBLEM DEFINITION VERSION 1.1**
 Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time).
 
-# 
+# **1.2 Identify constraints**
+
+|**SI.NO**|**Constraints**|
+|--|--|
+|1|Shape|
+|2|Size|
+|3|Budget|
+|4|Weight|
+
+
+## TABLE FOR DESIGN CONSTRAINTS
+
+|**Constraints**|**Shape and Size**|**Budget**|**Weight**|**Score**|
+|--|--|--|--|--|
+|**Shape and size**|****|1|0|1|
+|**Budget**|0|****|0|0|
+|**Weight**|1|1|****|2|
+
+## Rank of constraints
+* Weight
+* Shape and Size
+* Budget
+
+# PROBLEM DEFINITION VERSION 1.2 
+Design a digital table mounted clock with a suitable theme attractive to kids and also has IST display(Indian Standard Time) and is light as possible which is rectangular in shape and has a volume of 1 ft and has a ,maximum budget of 3500 rs.
+
 
  
