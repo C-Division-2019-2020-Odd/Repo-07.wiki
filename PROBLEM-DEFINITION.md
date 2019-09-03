@@ -10,8 +10,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |Do you need pendulum?| No | objective|
 |Do the clock need to have a function such as temperature?| Yes | Function|
 |Do you need the date to be displayed?| Yes | Function|
-|Should it be analog or digital?| Analog | Objective|
-|Material preferred for building a clock?| |Objective|
+|Should it be analog or digital?| Analog | Constraint|
+|Material preferred for building a clock?| Constraint |
 |Do you need a table clock or wall mounted clock?| Wall Mounted| Objective|
 |What other specifications?| |Objective |
 |Semi-automatic or Manual?| Manual|Constraint|
