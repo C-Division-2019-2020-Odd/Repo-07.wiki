@@ -1,22 +1,22 @@
 # **NEED DEFINITION**
 An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology. 
  
-| **Questions** | **Answers** | **Objective**|**Constraint**|**Function**|
+| **Questions** | **Answers** | **Objective/Constraint/Function**|
 | --|--|--|--|--|
-| What should be the size of the clock?|1 ft * 1 ft * 1 ft | No|Yes|No|
-| What is the required shape of the clock?|Rectangular |No |Yes|No|
-|Estimated budget?| 3500 rs| No|Yes|No
-|Do you need alarm in it?|No  |Yes|No|No|
-|Do you need pendulum?| Yes|No|Yes|No|
-|Do the clock need to have a function such as temperature?|No |Yes|No|No|
-|Do you need the date to be displayed?| No |Yes|No|No|
-|Should it be analog or digital?| Digital |No|No|Yes|
-|Material preferred for building a clock?|Whatever is available |Yes|No|No|
-|Do you need a table clock or wall mounted clock?|table clock |Yes|No|No|
-|What other specifications?| A light in weight as possible  |No|Yes|No|
-|Semi-automatic or Manual?|Semi-automatic |No|Yes|No|
-|12 hrs or 24 hrs display?|12 hrs |Yes|No|No|
-|Any theme to relate to ?| I want kids to be attracted to the clock|Yes|No|No|
+| What should be the size of the clock?|1 ft * 1 ft * 1 ft |Objective|
+| What is the required shape of the clock?|Rectangular |Objective|
+|Estimated budget?| 3500 rs|Constraint| 
+|Do you need alarm in it?|No  |Objective|
+|Do you need pendulum?| Yes|Constraint|
+|Do the clock need to have a function such as temperature?|No |Objective|
+|Do you need the date to be displayed?| No |Objective|
+|Should it be analog or digital?| Digital |Function|
+|Material preferred for building a clock?|Whatever is available |Objective|
+|Do you need a table clock or wall mounted clock?|table clock |Objective|
+|What other specifications?| A light in weight as possible  |Constraint|
+|Semi-automatic or Manual?|Semi-automatic |Constraint|
+|12 hrs or 24 hrs display?|12 hrs |Objective|
+|Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
 
 # **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
