@@ -3,18 +3,18 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
  
 | **Questions** | **Answers** | **These Questions help the designers to identify**|
 | --|--|--|
-| What should be the size of the clock?| 30 cm 30 cm 30 cm| Constraint|
-| What is the required shape of the clock?| Circular| Objective |
-|Estimated budget?| Rs.3000| Constraint |
-|Do you need alarm in it?| Yes | Function|
-|Do you need pendulum?| No | Objective|
-|Do the clock need to have a function such as temperature?| Yes | Function|
-|Do you need the date to be displayed?| Yes | Function|
-|Should it be analog or digital?| Analog | Constraint|
+| What should be the size of the clock?| | Constraint|
+| What is the required shape of the clock?| | Objective |
+|Estimated budget?| | Constraint |
+|Do you need alarm in it?|  | Function|
+|Do you need pendulum?| | Objective|
+|Do the clock need to have a function such as temperature?| | Function|
+|Do you need the date to be displayed?|  | Function|
+|Should it be analog or digital?|  | Constraint|
 |Material preferred for building a clock?| |Constraint |
-|Do you need a table clock or wall mounted clock?| Wall Mounted| Objective|
+|Do you need a table clock or wall mounted clock?| | Objective|
 |What other specifications?| |Objective |
-|Semi-automatic or Manual?| Manual|Constraint|
-|12 hrs or 24 hrs display?| 12 hrs| Objective|
+|Semi-automatic or Manual?| |Constraint|
+|12 hrs or 24 hrs display?| | Objective|
 |Any theme to relate to ?| |Objective|
  
