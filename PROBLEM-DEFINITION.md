@@ -60,6 +60,7 @@ Design a Digital clock with a suitable theme attractive to kids which is portabl
 2. time indicator
  
 #  Problem definition version 1.3
-Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500
+Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500 which contains a unique pendulum 
+and also has a time indicator after every hour
 
 
