@@ -28,21 +28,21 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## TABLE FOR DESIGN OBJECTIVES
 
 
-|**Objectives**|**Shape**|**Table Clock** |**Theme** | **Display**|**Score**|
+|**Objectives**|**Shape**|**Table Clock** |**Theme** | **Digital Display**|**Score**|
 |--|--|--|--|--|--|
 |**Shape**|****|0|0|0|0|0|
 |**Table Clock**|1|****|0|0|1|
 |**Theme** |1|1|****|0|2|
-|**Display**|0|1|2|****|3|
+|**Digital Display**|0|1|2|****|3|
 
 ### Rank of objectives
-* Display
+*  Digital Display
 * Theme
 * Table Clock
 * Shape
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape
+Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape
 
 # **1.2 Identify constraints**
 
@@ -52,16 +52,14 @@ Design a table mounted clock with a suitable theme attractive to kids with durab
 |2|Budget|
 |3|Weight|
 
-
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible
+Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500
    
 #  1.3 Establish Functions
 1. pendulum
 2. time indicator
  
 #  Problem definition version 1.3
-Design a digital table mounted clock with a pendulum and which has suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible also added with a time indicator
-
+Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500
 
 
