@@ -24,21 +24,21 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |1|Shape|
 |2|Table Clock|
 |3|Theme|
-|4|Material|
+|4|Display|
 ## TABLE FOR DESIGN OBJECTIVES
 
 
-|**Objectives**|**Shape**|**Table Clock** |**Theme** | **Material**|**Score**|
+|**Objectives**|**Shape**|**Table Clock** |**Theme** | **Display**|**Score**|
 |--|--|--|--|--|--|
 |**Shape**|****|0|0|0|0|0|
-|**Table Clock**|1|****|0|1|2|
-|**Theme** |1|1|****|1|3|
-|**Material**|1|0|0|0|****|1|
+|**Table Clock**|1|****|0|0|1|
+|**Theme** |1|1|****|0|2|
+|**Display**|1|0|1|2|****|3|
 
 ### Rank of objectives
+* Display
 * Theme
-* table Clock
-* Material
+* Table Clock
 * Shape
 
 ## **PROBLEM DEFINITION VERSION 1.1**
