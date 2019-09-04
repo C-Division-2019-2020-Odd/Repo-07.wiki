@@ -58,11 +58,10 @@ Design a table mounted clock with a suitable theme attractive to kids with durab
    
 #  1.3 Establish Functions
 1. pendulum
-2. digital display
-3. time indicator
+2. time indicator
  
 #  Problem definition version 1.3
-Design a table mounted clock with a suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible
+Design a digital table mounted clock with a pendulum and which has suitable theme attractive to kids with durable material and which has a rectangular shape and has a size of 1 cubic meter and has a budget of Rs.3500 only and weighs as light as possible also added with a time indicator
 
 
- 
+
