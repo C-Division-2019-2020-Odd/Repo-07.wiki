@@ -17,7 +17,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |12|Semi-automatic or Manual?|Semi-automatic |Constraint|
 |13|12 hrs or 24 hrs display?|12 hrs |Objective|
 |14|Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
-|15|Do you want a time indidcator?|Function
+|15|Do you want a time indidcator?|Yes|Function|
 
 # **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
