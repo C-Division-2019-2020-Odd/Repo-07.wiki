@@ -1,4 +1,4 @@
-# **NEED DEFINITION**
+# **NEED STATEMENT**
 An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology. 
  
 |**Sl. No**| **Questions** | **Answers** | **Objective/Constraint/Function**|
@@ -11,7 +11,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |6|Do the clock need to have a function such as temperature?|No |Objective|
 |7|Do you need the date to be displayed?| No |Objective|
 |8|Should it be analog or digital?| Digital |Objective|
-|9|Material preferred for building a clock?|Whatever is available |Objective|
+|9|Material preferred for building a clock?|With the available materials |Objective|
 |10|Do you need a table clock or wall mounted clock?|table clock |Objective|
 |11|What other specifications?| A light in weight as possible  |Constraint|
 |12|Semi-automatic or Manual?|Semi-automatic |Constraint|
@@ -30,19 +30,19 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 
 |**Objectives**|**Shape**|**Table Clock** |**Theme** | **Digital Display**|**Score**|
 |--|--|--|--|--|--|
-|**Shape**|****|0|0|0|0|0|
-|**Table Clock**|1|****|0|0|1|
+|**Shape**|****|1|0|0||1|
+|**Table Clock**|0|****|0|0|0|
 |**Theme** |1|1|****|0|2|
-|**Digital Display**|0|1|2|****|3|
+|**Digital Display**|1|1|1|****|3|
 
 ### Rank of objectives
-*  Digital Display
+* Digital Display
 * Theme
-* Table Clock
 * Shape
+* Table Clock
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape
+Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable
 
 # **1.2 Identify constraints**
 
@@ -53,14 +53,13 @@ Design a Digital clock with a suitable theme attractive to kids which is portabl
 |3|Weight|
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500
-   
+Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible
+
 #  1.3 Establish Functions
-1. pendulum
-2. time indicator
+1. Pendulum
+2. Time Indicator
  
 #  Problem definition version 1.3
-Design a Digital clock with a suitable theme attractive to kids which is portable and has a rectangular shape and whose size is 1 cubic meter and is as light as possible and fits under a budget of Rs.3500 which contains a unique pendulum 
-and also has a time indicator after every hour
 
 
+Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible
