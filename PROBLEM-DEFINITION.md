@@ -7,7 +7,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |2| What is the required shape of the clock?|Rectangular |Objective|
 |3|Estimated budget?| 3500 rs|Constraint| 
 |4|Do you need alarm in it?|No  |Objective|
-|5|Do you need pendulum?| Yes|Constraint|
+|5|Do you need pendulum?| Yes|Function|
 |6|Do the clock need to have a function such as temperature?|No |Objective|
 |7|Do you need the date to be displayed?| No |Objective|
 |8|Should it be analog or digital?| Digital |Objective|
@@ -17,6 +17,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |12|Semi-automatic or Manual?|Semi-automatic |Constraint|
 |13|12 hrs or 24 hrs display?|12 hrs |Objective|
 |14|Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
+|15|Do you want a time indidcator?|Function
 
 # **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
