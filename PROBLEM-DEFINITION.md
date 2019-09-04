@@ -30,7 +30,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 
 |**Objectives**|**Shape**|**Table Clock** |**Theme** | **Digital Display**|**Score**|
 |--|--|--|--|--|--|
-|**Shape**|****|1|0|0||1|
+|**Shape**|****|1|0|0|1|
 |**Table Clock**|0|****|0|0|0|
 |**Theme** |1|1|****|0|2|
 |**Digital Display**|1|1|1|****|3|
@@ -42,7 +42,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 * Table Clock
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable
+Design a Digital clock with a suitable theme attractive to kids which is rectangular in shape and is portable
 
 # **1.2 Identify constraints**
 
@@ -53,7 +53,7 @@ Design a Digital clock with a suitable theme attractive to kids which is rectang
 |3|Weight|
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible
+Design a Digital clock with a suitable theme attractive to kids which is rectangular in shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible
 
 #  1.3 Establish Functions
 1. Pendulum
