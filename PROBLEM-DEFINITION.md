@@ -33,7 +33,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |**Shape**|****|0|0|0|0|0|
 |**Table Clock**|1|****|0|0|1|
 |**Theme** |1|1|****|0|2|
-|**Display**|1|0|1|2|****|3|
+|**Display**|0|1|2|****|3|
 
 ### Rank of objectives
 * Display
