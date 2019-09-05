@@ -59,6 +59,7 @@ Design a clock which has digital display and which is also having a very suitabl
 
 ## PROBLEM DEFINITION VERSION 1.2 
 Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display. The size of the clock is equivalent to or less than 1 cubic feet and the product should have a budget of Rs.3500 and its weight should be as light as possible.
+
 |**SI.NO**|**Functions**|
 |--|--|
 |1|Pendulum|
