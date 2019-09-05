@@ -17,7 +17,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |12|Semi-automatic or Manual?|Semi-automatic |Constraint|
 |13|12 hrs or 24 hrs display?|12 hrs |Objective|
 |14|Any theme to relate to ?| I want kids to be attracted to the clock|Objective|
-|15|Do you want a time indidcator?|Yes|Function|
+|15|Do you want a time indicator?|Yes|Function|
 
 # **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
@@ -26,12 +26,15 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |2|Table Clock|
 |3|Theme|
 |4|Display|
+|5|Alarm|
+|6|Temperature|
+|7|Portable|
+|8|12 hrs Display|
 ## TABLE FOR DESIGN OBJECTIVES
 
-
-|**Objectives**|**Shape**|**Table Clock** |**Theme** | **Digital Display**|**Score**|
+|**Objectives**|**Rectangular Shape**|**Table Clock** |**Theme** | **Digital Display**|**Score**|
 |--|--|--|--|--|--|
-|**Shape**|****|1|0|0|1|
+|**Rectangular Shape**|****|1|0|0|1|
 |**Table Clock**|0|****|0|0|0|
 |**Theme** |1|1|****|0|2|
 |**Digital Display**|1|1|1|****|3|
@@ -39,11 +42,11 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ### Rank of objectives
 * Digital Display
 * Theme
-* Shape
+* Rectangular Shape
 * Table Clock
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock.
+Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display.
 
 # **1.2 Identify constraints**
 
@@ -52,14 +55,13 @@ Design a clock which has digital display and which is also having a very suitabl
 |1|Size|
 |2|Budget|
 |3|Weight|
+|4|Automatic|
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock, The size of the clock is equivalent to 1 cubic feet
-and should have a very low budget of Rs.3500 and its weight should be as light as possible
+Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display. The size of the clock is equivalent to or less than 1 cubic feet and the product should have a budget of Rs.3500 and its weight should be as light as possible.
 #  1.3 Establish Functions
 1. Pendulum
 2. Time Indicator
- 
+  
 #  Problem definition version 1.3
-Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock, The size of the clock is equivalent to 1 cubic feet
-and should have a very low budget of Rs.3500 and its weight should be as light as possible, its also consist of a very attractive pendulum and it also indicates the time after every hour and is made up of a modern technology
+Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display. The size of the clock is equivalent to or less than 1 cubic feet and the product should have a budget of Rs.3500 and its weight should be as light as possible. It also consist of a very attractive pendulum and it also has a unique time indication  after every hour and is made up of a modern technology.
