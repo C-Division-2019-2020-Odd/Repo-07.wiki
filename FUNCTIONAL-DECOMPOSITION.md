@@ -1,6 +1,6 @@
-# **functions of mechanical clock**
+# **Functions of mechanical clock**
 
-* display of time
- 
- 
+* Time indicator
+* Pendulum
 
+                                                  
