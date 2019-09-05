@@ -22,7 +22,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 # **1.1 IDENTIFY OBJECTIVES**
 |**SI.NO**| **Objectives** | 
 |--|--|
-|1|Shape|
+|1|Rectangular Shape|
 |2|Table Clock|
 |3|Theme|
 |4|Display|
@@ -59,10 +59,10 @@ Design a clock which has digital display and which is also having a very suitabl
 
 ## PROBLEM DEFINITION VERSION 1.2 
 Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display. The size of the clock is equivalent to or less than 1 cubic feet and the product should have a budget of Rs.3500 and its weight should be as light as possible.
-#  1.3|**SI.NO**|**Constraints**|
-      |--|--|
-     |1.|Pendulum|
-     |2.Time Indicator|
+|**SI.NO**|**Functions**|
+|--|--|
+|1|Pendulum|
+|2|Time Indicator|
   
 #  Problem definition version 1.3
 Design a clock which has digital display and which is also having a very suitable and attractive theme for kids and which is rectangular in shape and is a portable table mounted clock and has a 12 hrs display. The size of the clock is equivalent to or less than 1 cubic feet and the product should have a budget of Rs.3500 and its weight should be as light as possible. It also consist of a very attractive pendulum and it also has a unique time indication  after every hour and is made up of a modern technology.
