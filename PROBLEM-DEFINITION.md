@@ -43,7 +43,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 * Table Clock
 
 ## **PROBLEM DEFINITION VERSION 1.1**
-Design a Digital clock with a suitable theme attractive to kids which is rectangular in shape and is portable
+Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock.
 
 # **1.2 Identify constraints**
 
@@ -54,12 +54,12 @@ Design a Digital clock with a suitable theme attractive to kids which is rectang
 |3|Weight|
 
 ## PROBLEM DEFINITION VERSION 1.2 
-Design a Digital clock with a suitable theme attractive to kids which is rectangular in shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible
-
+Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock, The size of the clock is equivalent to 1 cubic feet
+and should have a very low budget of Rs.3500 and its weight should be as light as possible
 #  1.3 Establish Functions
 1. Pendulum
 2. Time Indicator
  
 #  Problem definition version 1.3
-
-Design a Digital clock with a suitable theme attractive to kids which is rectangular shape and is portable and has a size of 1 cubic meter and has a maximum of budget of Rs.3500 and is as light as possible and also has a unique styled pendulum and also gives a time indication after every hour and which is made up of recent technology
+Design a clock which has digital display and which is also having a very suitable and attractive theme and which is rectangular in shape and is a portable table mounted clock, The size of the clock is equivalent to 1 cubic feet
+and should have a very low budget of Rs.3500 and its weight should be as light as possible, its also consist of a very attractive pendulum and it also indicates the time after every hour and is made up of a modern technology
