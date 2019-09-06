@@ -3,7 +3,7 @@
 * Time indicator
 * Pendulum
 
- # Subfunctions
+ # Black box
  
  * LED display connected with Integrated circuits                                                  
  * Programming digital clock with 12Hrs format 
