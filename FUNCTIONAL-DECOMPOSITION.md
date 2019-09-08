@@ -1,7 +1,8 @@
-# **Functional decomposition of mechanical clock** 
+# **Functional decomposition of digital clock** 
 
-* Takes in electrical energy.
-* Display time
+* Intake of electrical energy.
+* Display time.
+* Indicate time after every hour.
 * 
 
  
