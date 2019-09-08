@@ -1,14 +1,9 @@
-# **Functions of mechanical clock**
+# **Functional decomposition of mechanical clock** 
 
-* Time indicator
-* Pendulum
+* Takes in electrical energy.
+* Display time
+* 
 
- # Black box
- 
- * LED display connected with Integrated circuits                                                  
- * Programming digital clock with 12Hrs format 
- * Oscillation of pendulum connected to digital clock every hour 
- * Energy from 'ALKALINE BATTERY' used as source for functioning of clock
  
  
 
