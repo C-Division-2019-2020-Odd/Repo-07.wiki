@@ -11,6 +11,7 @@
 
 * Intake of electrical energy.
 * Receiving program command from Arduino
+* Ossilation of pendulum
 * Display time.
 * Indicate time after every hour.
 * 
