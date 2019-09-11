@@ -23,7 +23,7 @@
 1. Input of electrical energy
 2. Receiving electrical energy
 
-* **Other useless stuff**
+* **Other useless shit**
 1. Stability of base
 2. Oscillation of pendulum
 3. Receiving program command from Arduino
