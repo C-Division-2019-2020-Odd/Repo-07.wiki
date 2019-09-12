@@ -1,6 +1,15 @@
 # **BLACK BOX** 
  A **black box** is a device, system or object which can be viewed in terms of its inputs and outputs, without any knowledge of its internal workings.Normally, inputs and outputs are given in the form of Energy, Material and Data.
-![1](https://user-images.githubusercontent.com/54302910/64684000-eea31880-d4a1-11e9-8f4b-7eb7ecf2734a.png)
+![BLACK BOX](https://user-images.githubusercontent.com/54302910/64765784-69cc0380-d562-11e9-9abd-ce4c8624a499.png)
+
+|**SL.NO**|**INPUT**|**OUTPUT**|
+|--|--|--|
+|1.|Electrical Energy|Sound Energy|
+|2.||Light Energy|
+|3.||Kinetic Energy|  
+|4.|Setting Time|Display of Seconds|
+|5.||Display of Minutes|
+|6.||Display of Hours| 
 # **Functional decomposition of digital clock** 
 
 * Input of electrical energy.
