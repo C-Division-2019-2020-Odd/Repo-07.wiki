@@ -37,7 +37,7 @@
 2. Oscillation of pendulum
 3. Receiving program command from Arduino
 4. Indicate time after every hour
-
+# **GLASS BOX**
  
- 
+ Glass box is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
 
