@@ -48,4 +48,9 @@
 
 |**SI.NO**|**USER ACTION**|**MACHINE BEHAVIOUR**|
 |--|--|--|
+|1|Switch on|program runs|
+|||Motor runs|
+|||Sensor senses|
+|||digits start changing|
+|2|Switch off|Run time in background and show the exact time at start|
 # **DO NOT SAVE THE PAGE**
