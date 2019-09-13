@@ -39,6 +39,8 @@
 2. Oscillation of pendulum
 3. Indicate time after every hour
 
+![FUNCTIONAL TREE](https://user-images.githubusercontent.com/54302910/64886668-59ac4500-d684-11e9-9ff6-dea0117f4d86.png)
+
 # **GLASS BOX**
  
  **Glass box** is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
