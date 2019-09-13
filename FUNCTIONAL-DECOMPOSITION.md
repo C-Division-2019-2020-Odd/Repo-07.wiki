@@ -41,7 +41,7 @@
 
 # **GLASS BOX**
  
- Glass box is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
+ **Glass box** is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
 ![GLASS BOX](https://user-images.githubusercontent.com/54302910/64883128-4a28fe00-d67c-11e9-9e11-b4a535ae45ac.png)
 
 # **USER MACHINE INTERACTION**
@@ -51,5 +51,5 @@
 |1|Switch on|program runs|
 |||Motor runs|
 |||Sensor senses|
-|||digits start changing|
+|||Digits start changing|
 |2|Switch off|Run time in background and show the exact time at start|
