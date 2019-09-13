@@ -23,7 +23,7 @@
 * Receiving electrical energy  
 
 # **FUNCTIONAL TREE**
-* **Display of time**
+* **Time Setting**
 1. Display of minutes.
 2. Display of seconds.
 3. Display of hours
@@ -31,12 +31,14 @@
 * **Energy**
 1. Input of electrical energy
 2. Receiving electrical energy
+3. Sound energy
+4. Light energy
 
-* **Other useless shit**
+* **stuff**
 1. Stability of base
 2. Oscillation of pendulum
-3. Receiving program command from Arduino
-4. Indicate time after every hour
+3. Indicate time after every hour
+
 # **GLASS BOX**
  
  Glass box is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
