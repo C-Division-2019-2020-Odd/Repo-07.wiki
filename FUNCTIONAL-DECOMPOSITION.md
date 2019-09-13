@@ -43,3 +43,4 @@
  
  Glass box is a style of testing that considers the inputs, the outputs, and the relationships specified between them, together with knowledge of the internal structure or processing.
 
+![GLASS BOX](https://user-images.githubusercontent.com/54302910/64859612-5abf8100-d648-11e9-86f4-f947aafc9814.png)
