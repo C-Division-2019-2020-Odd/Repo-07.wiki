@@ -53,4 +53,3 @@
 |||Sensor senses|
 |||digits start changing|
 |2|Switch off|Run time in background and show the exact time at start|
-# **DO NOT SAVE THE PAGE**
