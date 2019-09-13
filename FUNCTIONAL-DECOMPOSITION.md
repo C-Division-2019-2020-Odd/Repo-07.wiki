@@ -34,7 +34,7 @@
 3. Sound energy
 4. Light energy
 
-* **stuff**
+* **Others**
 1. Stability of base
 2. Oscillation of pendulum
 3. Indicate time after every hour
